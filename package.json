@@ -22,5 +22,12 @@
 			"version": ">=12.6",
 			"onFail": "warn"
 		}
+	},
+	"scripts": {
+	  "typecheck": "tsc -p ./apps/api/tsconfig.json"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.6",
+		"typescript": "^7.0.2"
 	}
 }
