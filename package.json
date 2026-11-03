@@ -16,20 +16,23 @@
 		"url": "git+https://github.com/NeuralVector/ECAP.git"
 	},
 	"type": "module",
+	"scripts": {
+		"typecheck": "tsc -p ./apps/api/tsconfig.json",
+		"lint": "oxlint",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.6",
+		"oxfmt": "^0.75.0",
+		"oxlint": "^1.90.0",
+		"typescript": "^7.0.2"
+	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
 			"version": ">=12.6",
 			"onFail": "warn"
 		}
-	},
-	"scripts": {
-	  "typecheck": "tsc -p ./apps/api/tsconfig.json",
-		"lint": "oxlint"
-	},
-	"devDependencies": {
-		"@types/node": "^26.6.6",
-		"oxlint": "^1.90.0",
-		"typescript": "^7.0.2"
 	}
 }
